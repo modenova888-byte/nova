@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA | Rise Above</title>
+  <meta name="description" content="Nova Agency - فريق محترف يقدم حلول تسويقية رقمية وابداعية، يضمن نجاح عملك ونمو شركتك.">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      background-color: #0b0b0f;
+      color: #ffffff;
+    }
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: radial-gradient(circle at top, #6a00ff, #0b0b0f 80%);
+    }
+    header img {
+      width: 100px;
+      margin-bottom: 20px;
+    }
+    header h1 {
+      font-size: 48px;
+      margin: 10px 0;
+      letter-spacing: 2px;
+    }
+    header p {
+      font-size: 20px;
+      font-style: italic;
+      opacity: 0.85;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 32px;
+    }
+    .team {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+    }
+    .member {
+      background: #15151d;
+      border-radius: 15px;
+      padding: 20px;
+      max-width: 300px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(106,0,255,0.2);
+      transition: transform 0.3s;
+    }
+    .member:hover {
+      transform: translateY(-10px);
+    }
+    .member img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+      background: #fff; /* Placeholder background */
+    }
+    .member h3 {
+      margin-bottom: 10px;
+      font-size: 22px;
+    }
+    .member p {
+      font-size: 15px;
+      line-height: 1.4;
+      opacity: 0.85;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0b0b0f;
+      font-size: 14px;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="https://via.placeholder.com/100x100.png?text=N" alt="NOVA Logo">
+    <h1>NOVA</h1>
+    <p>Rise Above</p>
+  </header>
+
+  <section>
+    <h2>Our Team</h2>
+    <div class="team">
+      <div class="member">
+        <img src="https://via.placeholder.com/120" alt="محمد حجاج">
+        <h3>محمد حجاج</h3>
+        <p>المدير التنفيذي وMedia Buyer الرئيسي، يقود الفريق برؤية استراتيجية ويضمن نجاح كل حملة رقمية من التخطيط للتنفيذ.</p>
+      </div>
+      <div class="member">
+        <img src="https://via.placeholder.com/120" alt="عادل ظريف">
+        <h3>عادل ظريف</h3>
+        <p>المسوق الرئيسي والذراع اليمنى لمحمد، ينفذ الحملات اليومية ويحول الاستراتيجية إلى نتائج ملموسة ويشرف على كل التفاصيل.</p>
+      </div>
+      <div class="member">
+        <img src="https://via.placeholder.com/120" alt="أحمد عبد العال">
+        <h3>أحمد عبد العال</h3>
+        <p>المونتير وكرييتف كونتنت، مسؤول عن جميع الفيديوهات والتصاميم والمحتوى الإبداعي لضمان جودة عالية واحترافية كاملة.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 NOVA. All rights reserved.
+  </footer>
+
+</body>
+</html>
