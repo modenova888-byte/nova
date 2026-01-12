@@ -4,43 +4,62 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NOVA | Rise Above</title>
-  <meta name="description" content="Nova Agency - فريق محترف يقدم حلول تسويقية رقمية وابداعية، يضمن نجاح عملك ونمو شركتك.">
+  <meta name="description" content="Nova Agency - فريق محترف يقدم خدمات تسويقية وابداعية، يضمن نجاح عملك ونمو شركتك.">
   <style>
+    /* ====== Base Styles ====== */
     body {
       margin: 0;
       font-family: 'Helvetica Neue', Arial, sans-serif;
       background-color: #0b0b0f;
-      color: #ffffff;
+      color: #fff;
     }
+    a { text-decoration: none; color: inherit; }
+    img { display: block; }
+
+    /* ====== Header ====== */
     header {
       text-align: center;
-      padding: 60px 20px;
+      padding: 80px 20px;
       background: radial-gradient(circle at top, #6a00ff, #0b0b0f 80%);
+      overflow: hidden;
     }
     header img {
       width: 100px;
       margin-bottom: 20px;
+      animation: fadeInUp 1s ease forwards;
+      opacity: 0;
     }
     header h1 {
-      font-size: 48px;
+      font-size: 52px;
       margin: 10px 0;
       letter-spacing: 2px;
+      animation: fadeInUp 1.2s ease forwards;
+      opacity: 0;
     }
     header p {
-      font-size: 20px;
+      font-size: 22px;
       font-style: italic;
       opacity: 0.85;
+      animation: fadeInUp 1.4s ease forwards;
     }
+
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(20px);}
+      100% { opacity: 1; transform: translateY(0);}
+    }
+
+    /* ====== Team Section ====== */
     section {
       padding: 60px 20px;
-      max-width: 1000px;
+      max-width: 1200px;
       margin: auto;
     }
     h2 {
       text-align: center;
-      margin-bottom: 40px;
-      font-size: 32px;
+      margin-bottom: 50px;
+      font-size: 34px;
     }
+
     .team {
       display: flex;
       flex-wrap: wrap;
@@ -50,31 +69,34 @@
     .member {
       background: #15151d;
       border-radius: 15px;
-      padding: 20px;
+      padding: 25px;
       max-width: 300px;
       text-align: center;
       box-shadow: 0 0 20px rgba(106,0,255,0.2);
-      transition: transform 0.3s;
+      transition: transform 0.3s, box-shadow 0.3s;
+      opacity: 0;
+      animation: fadeInUp 1s ease forwards;
     }
+    .member:nth-child(1) { animation-delay: 0.2s; }
+    .member:nth-child(2) { animation-delay: 0.4s; }
+    .member:nth-child(3) { animation-delay: 0.6s; }
+
     .member:hover {
       transform: translateY(-10px);
+      box-shadow: 0 0 30px rgba(106,0,255,0.4);
     }
     .member img {
       width: 120px;
       height: 120px;
       border-radius: 50%;
       margin-bottom: 15px;
-      background: #fff; /* Placeholder background */
+      background: #fff; /* Placeholder */
     }
-    .member h3 {
-      margin-bottom: 10px;
-      font-size: 22px;
-    }
-    .member p {
-      font-size: 15px;
-      line-height: 1.4;
-      opacity: 0.85;
-    }
+    .member h3 { margin-bottom: 5px; font-size: 22px; }
+    .member h4 { margin-bottom: 10px; font-size: 16px; opacity: 0.8; }
+    .member p { font-size: 14px; line-height: 1.5; opacity: 0.85; }
+
+    /* ====== Footer ====== */
     footer {
       text-align: center;
       padding: 20px;
@@ -82,37 +104,59 @@
       font-size: 14px;
       opacity: 0.7;
     }
+
+    /* ====== Responsive ====== */
+    @media (max-width: 900px) {
+      .team { flex-direction: column; align-items: center; }
+    }
   </style>
 </head>
 <body>
 
+  <!-- ====== Header ====== -->
   <header>
     <img src="https://via.placeholder.com/100x100.png?text=N" alt="NOVA Logo">
     <h1>NOVA</h1>
     <p>Rise Above</p>
   </header>
 
+  <!-- ====== Team Section ====== -->
   <section>
-    <h2>Our Team</h2>
+    <h2>Our Team / فريقنا</h2>
     <div class="team">
+      <!-- محمد حجاج -->
       <div class="member">
         <img src="https://via.placeholder.com/120" alt="محمد حجاج">
-        <h3>محمد حجاج</h3>
-        <p>المدير التنفيذي وMedia Buyer الرئيسي، يقود الفريق برؤية استراتيجية ويضمن نجاح كل حملة رقمية من التخطيط للتنفيذ.</p>
+        <h3>Mohamed Haggag</h3>
+        <h4>Executive Director & Media Buyer</h4>
+        <p>Mohamed leads the team with strategic vision, overseeing campaigns to achieve maximum results.</p>
+        <p>محمد يقود الفريق برؤية استراتيجية واضحة، ويشرف على كل الحملات لضمان أفضل النتائج.</p>
+        <p>بالبلدي: هو دماغ الشركة، كل حاجة ماشية صح بسببه.</p>
       </div>
+
+      <!-- عادل ظريف -->
       <div class="member">
         <img src="https://via.placeholder.com/120" alt="عادل ظريف">
-        <h3>عادل ظريف</h3>
-        <p>المسوق الرئيسي والذراع اليمنى لمحمد، ينفذ الحملات اليومية ويحول الاستراتيجية إلى نتائج ملموسة ويشرف على كل التفاصيل.</p>
+        <h3>Adel Zareef</h3>
+        <h4>Marketing Lead & Right Hand</h4>
+        <p>Adel executes daily campaigns and turns strategy into real results, handling all details precisely.</p>
+        <p>عادل ينفذ الحملات اليومية ويشرف على كل التفاصيل لضمان جودة التنفيذ.</p>
+        <p>بالبلدي: ده دراع محمد اليمين، اللي بيظبط كل حاجة في الحملات.</p>
       </div>
+
+      <!-- أحمد عبد العال -->
       <div class="member">
         <img src="https://via.placeholder.com/120" alt="أحمد عبد العال">
-        <h3>أحمد عبد العال</h3>
-        <p>المونتير وكرييتف كونتنت، مسؤول عن جميع الفيديوهات والتصاميم والمحتوى الإبداعي لضمان جودة عالية واحترافية كاملة.</p>
+        <h3>Ahmed Abdel Aal</h3>
+        <h4>Creative Content & Editor</h4>
+        <p>Ahmed handles all creative content and video editing, making campaigns professional and impactful.</p>
+        <p>أحمد مسؤول عن كل المحتوى الإبداعي والمونتاج لضمان جودة الحملات.</p>
+        <p>بالبلدي: ده اللي بيظبط كل الفيديوهات والصور عشان تبقى جامدة.</p>
       </div>
     </div>
   </section>
 
+  <!-- ====== Footer ====== -->
   <footer>
     © 2026 NOVA. All rights reserved.
   </footer>
